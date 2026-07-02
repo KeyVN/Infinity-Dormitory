@@ -1,0 +1,67 @@
+.unit-container {
+  padding: 10px;
+}
+
+.control-box {
+  width: 60%;
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  margin-bottom: 20px;
+}
+
+.control-box h3 {
+  margin-top: 0;
+  font-size: 24rem;
+  color: #333;
+}
+
+.date-inputs {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.wrapper {
+  display: flex;
+  justify-content: center;
+}
+
+.student-table {
+  width: 60%;
+  border-collapse: collapse;
+}
+
+.student-table th {
+  background: #f8f9fa;
+  padding: 12px;
+  text-align: left;
+  border-bottom: 2px solid #dee2e6;
+}
+
+.student-table td {
+  padding: 12px;
+  border-bottom: 1px solid #eee;
+}
+
+.alert {
+  padding: 15px;
+  border-radius: 4px;
+  margin-bottom: 15px;
+}
+
+.alert-warning {
+  background-color: #fff3cd;
+  border: 1px solid #ffeeba;
+  color: #856404;
+}
+
+.btn-unit-edit {
+  margin-right: 5px;
+}
+
+.action-cell {
+  display: flex;
+  gap: 5px;
+}
